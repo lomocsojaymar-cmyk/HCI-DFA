@@ -1,0 +1,9 @@
+DFA seal: Department of Foreign Affairs, Philippines.
+The official passport website identifies its seal at:
+https://www.passport.gov.ph/Content/img/dfa_logo.png
+
+Locally hosted image obtained from Wikimedia Commons because the official image download returned an access challenge:
+https://commons.wikimedia.org/wiki/File:Seal_of_the_Department_of_Foreign_Affairs_of_the_Philippines.svg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Seal_of_the_Department_of_Foreign_Affairs_of_the_Philippines.svg/250px-Seal_of_the_Department_of_Foreign_Affairs_of_the_Philippines.svg.png
+
+Accessed December 2, 2026. Commons lists the seal as Philippine government public-domain work. Used here to identify the subject of an explicitly labeled academic prototype, not to imply DFA endorsement.
