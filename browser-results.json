@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "passed": [
+    "Complete seven-step booking, required-field errors, impossible date recovery, email mismatch, retained entries, review edits, confirmation",
+    "Reschedule review, cancel confirmation, keep appointment, confirmed cancellation",
+    "Session warning, extension, expiration pause and preserved entries",
+    "Voluntary consent, optional recorder, withdrawal and clearing",
+    "Built-in demonstration appointment and reload behavior",
+    "No JavaScript errors; page headings and input labels; responsive layout at 1440, 390 and 320 pixels"
+  ],
+  "browser": "Microsoft Edge / Playwright",
+  "limitations": [
+    "No full screen-reader audit",
+    "No complete WCAG conformance audit"
+  ]
+}
